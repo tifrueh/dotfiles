@@ -16,7 +16,7 @@ Applications:
 * dunst
 * gnome-keyring
 * grim
-* kitty
+* alacritty
 * nnn
 * playerctl
 * sway
