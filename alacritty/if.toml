@@ -1,0 +1,33 @@
+[font]
+normal.family = "VT323"
+size = 20
+
+[window]
+padding.x = 16
+padding.y = 10
+dynamic_padding = true
+
+[colors.primary]
+foreground = "#ffffff"
+background = "#000000"
+
+[colors.search]
+matches.foreground = "CellBackground"
+matches.background = "#e06c75"
+focused_match.foreground = "CellBackground"
+focused_match.background = "#e5c07b"
+
+[colors.hints]
+start.foreground = "CellBackground"
+start.background = "#e5c07b"
+end.foreground = "CellBackground"
+end.background = "#e06c75"
+
+[colors.normal]
+black = "#000000"
+red = "#e06c75"
+yellow = "#e5c07b"
+blue = "#61afef"
+magenta = "#c678dd"
+cyan = "#56b6c2"
+white = "#ffffff"

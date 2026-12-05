@@ -1,0 +1,6 @@
+[general]
+import = [
+    "general.toml",
+    "themes/onehalfdark.toml",
+    "local.toml"
+]

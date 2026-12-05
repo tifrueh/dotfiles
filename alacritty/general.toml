@@ -1,0 +1,9 @@
+[window]
+padding.x = 10
+padding.y = 8
+dynamic_padding = true
+
+[font]
+normal.family = "SauceCodePro Nerd Font Mono"
+normal.style = "Medium"
+size = 11
