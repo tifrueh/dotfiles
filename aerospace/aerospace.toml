@@ -6,7 +6,6 @@ config-version = 2
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
 after-startup-command = [
     'exec-and-forget borders active_color=0xff61afef inactive_color=0xff282c34 width=5.0 hidpi=on',
-    'exec-and-forget alacritty --daemon --socket /tmp/aerospace.alacritty.sock >> /tmp/test.log',
 ]
 
 # Start AeroSpace at login
@@ -170,7 +169,7 @@ on-mode-changed = []
     ctrl-alt-f5 = 'reload-config'
     ctrl-alt-space = 'layout floating tiling'
     ctrl-alt-f = 'macos-native-fullscreen'
-    ctrl-alt-enter = 'exec-and-forget alacritty msg --socket /tmp/aerospace.alacritty.sock create-window'
+    ctrl-alt-enter = 'exec-and-forget open -n /Applications/MacPorts/Alacritty.app'
 
 # Force workspace 10 to secondary monitor.
 [workspace-to-monitor-force-assignment]
