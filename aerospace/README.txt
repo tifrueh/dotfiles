@@ -7,3 +7,6 @@ This module contains the main configuration file for the 'aerospace' tiling
 as intended, the following package is also necessary:
 
 <https://github.com/FelixKratz/JankyBorders>
+
+Also note that Alacritty is the default terminal emulator for this
+configuration, so it should be installed as well.
