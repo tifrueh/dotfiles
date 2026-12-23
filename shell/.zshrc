@@ -50,6 +50,28 @@ fi
 # Activate zle vi emulation.
 bindkey -v
 
+if [[ $TERM =~ 'tmux-.*' || $TERM =~ 'xterm-.*' || $TERM == 'alacritty' ]]; then
+
+    autoload -Uz add-zle-hook-widget
+
+    # Set the cursor based on the vi mode.
+    function custom-keymap-select {
+        case $KEYMAP in
+            # Use steady block cursor in command mode.
+            vicmd)       printf '\e[2 q' ;;
+            # Use steady bar cursor in insert mode.
+            viins|main)  printf '\e[6 q' ;;
+        esac
+    }
+    add-zle-hook-widget zle-keymap-select custom-keymap-select
+
+    function custom-line-init {
+        # Start with insert mode cursor.
+        printf '\e[6 q'
+    }
+    add-zle-hook-widget zle-line-init custom-line-init
+fi
+
 # Unbind command mode.
 bindkey -a -r ':'
 
