@@ -38,6 +38,13 @@ if exists("+termguicolors")
     set termguicolors
 endif
 
+" Use fancy cursors in supporting terminals.
+if &term =~ "tmux-.*" || &term =~ "xterm-.*" || &term =~ "alacritty"
+    let &t_SI = "\<Esc>[6 q"
+    let &t_SR = "\<Esc>[4 q"
+    let &t_EI = "\<Esc>[2 q"
+endif
+
 " "TODO" highlighting
 highlight Todo cterm=underline ctermfg=73 ctermbg=NONE gui=underline guifg=#56b6c2 guibg=NONE
 syntax match Todo /TODO/
