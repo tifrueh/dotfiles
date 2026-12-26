@@ -70,6 +70,12 @@ if [[ $TERM =~ 'tmux-.*' || $TERM =~ 'xterm-.*' || $TERM == 'alacritty' ]]; then
         printf '\e[6 q'
     }
     add-zle-hook-widget zle-line-init custom-line-init
+
+    function custom-line-finish {
+        # Reset to default cursor.
+        printf '\e[0 q'
+    }
+    add-zle-hook-widget zle-line-finish custom-line-finish
 fi
 
 # Unbind command mode.
