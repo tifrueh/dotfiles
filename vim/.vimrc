@@ -32,7 +32,7 @@ autocmd InsertEnter * match Trail //
 autocmd VimEnter,WinEnter,InsertLeave * match Trail /\s\+$/
 
 " Set termguicolors if available.
-if exists("+termguicolors")
+if exists("+termguicolors") && exists("$COLORTERM")
     let &t_8f = "\<Esc>[38;2;%lu;%lu;%lum"
     let &t_8b = "\<Esc>[48;2;%lu;%lu;%lum"
     set termguicolors

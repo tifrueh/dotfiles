@@ -31,13 +31,6 @@ vim.cmd.colorscheme('onehalfdark')
 -- Configure floating window borders.
 vim.o.winborder         = 'rounded'
 
--- Use true colors in the color scheme if possible.
-if vim.fn.exists('+termguigolors') == 1 then
-    vim.v.t_8f          = '\\<Esc>[38;2;%lu;%lu;%lum'
-    vim.v.t_8b          = '\\<Esc>[48;2;%lu;%lu;%lum'
-    vim.o.termguicolors = true
-end
-
 -- Configure whitespace highlighting.
 vim.api.nvim_set_hl(0, 'Whitespace', { fg = '#5c6370', bg = nil })
 vim.api.nvim_set_hl(0, 'Trail', { fg = nil, bg = '#e06c75' })
